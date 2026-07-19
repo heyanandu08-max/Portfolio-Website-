@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule a call — A.S.A</title>
+<meta name="description" content="Book a call with Anandu (A.S.A), Software Developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="dot"></span>A.S.A</a>
+    <div class="nav-links">
+      <a href="index.html" data-page="index.html">home</a>
+      <a href="index.html#about" data-page="">about</a>
+      <a href="index.html#skills" data-page="">skills</a>
+      <a href="contact.html" data-page="contact.html">contact</a>
+      <button class="sound-toggle" data-sound-toggle aria-pressed="false" aria-label="Toggle background sound">
+        <span></span><span></span><span></span><span></span>
+      </button>
+      <a href="schedule.html" class="nav-cta" data-page="schedule.html">Schedule call</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">schedule.sh</div>
+    <h1 class="page-title">Book a call.</h1>
+    <p class="page-sub">Pick a time that works for you — it'll drop straight into my Google Calendar and send both of us a confirmation.</p>
+  </div>
+</header>
+
+<section style="border-top:none; padding-top:12px;">
+  <div class="wrap">
+
+    <div class="cal-embed-wrap">
+      <div class="cal-embed-head">
+        <span>~/anandu/calendar — appointment schedule</span>
+        <span class="badge">● synced</span>
+      </div>
+      <iframe
+        src="https://calendar.app.google/bBQhL5AG3kUhtYXf7"
+        style="width:100%; border:0; min-height:600px; display:block;"
+        title="Book a meeting with Anandu">
+      </iframe>
+    </div>
+
+    <div style="margin-top:20px; text-align:center;">
+      <a id="calFallback" href="https://calendar.app.google/bBQhL5AG3kUhtYXf7" target="_blank" rel="noopener" class="btn btn-primary">Open booking page in Google Calendar →</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Anandu · A.S.A</span>
+    <span><a href="index.html">back to home</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

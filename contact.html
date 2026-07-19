@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — A.S.A</title>
+<meta name="description" content="Get in touch with Anandu (A.S.A), Software Developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo"><span class="dot"></span>A.S.A</a>
+    <div class="nav-links">
+      <a href="index.html" data-page="index.html">home</a>
+      <a href="index.html#about" data-page="">about</a>
+      <a href="index.html#skills" data-page="">skills</a>
+      <a href="contact.html" data-page="contact.html">contact</a>
+      <button class="sound-toggle" data-sound-toggle aria-pressed="false" aria-label="Toggle background sound">
+        <span></span><span></span><span></span><span></span>
+      </button>
+      <a href="schedule.html" class="nav-cta" data-page="schedule.html">Schedule call</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="eyebrow">contact</div>
+    <h1 class="page-title">Let's talk.</h1>
+    <p class="page-sub">Whether it's a project, a role, or just a question about my work — here's how to reach me.</p>
+  </div>
+</header>
+
+<section style="border-top:none; padding-top:20px;">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div>
+        <div class="config-block">
+          <div class="file-head">contact.yaml</div>
+          <div class="config-body">
+            <div class="config-line"><span class="config-key">name:</span> <span class="config-val">Anandu (A.S.A)</span></div>
+            <div class="config-line"><span class="config-key">role:</span> <span class="config-val">Software Developer</span></div>
+            <div class="config-line"><span class="config-key">phone:</span> <span class="config-val"><a href="tel:+919447432457">+91 94474 32457</a></span></div>
+            <div class="config-line"><span class="config-key">email:</span> <span class="config-val"><a href="mailto:hey.anandu08@gmail.com">hey.anandu08@gmail.com</a></span></div>
+            <div class="config-line"><span class="config-key">github:</span> <span class="config-val"><a href="https://github.com/heyanandu08-max" target="_blank" rel="noopener">github.com/heyanandu08-max</a></span></div>
+            <div class="config-line"><span class="config-key">availability:</span> <span class="config-val">open to work</span></div>
+          </div>
+        </div>
+
+        <div class="contact-quick">
+          <div class="quick-item">
+            <div class="quick-icon">☎</div>
+            <div>
+              <div class="quick-label">phone</div>
+              <div class="quick-value"><a href="tel:+919447432457">+91 94474 32457</a></div>
+            </div>
+          </div>
+          <div class="quick-item">
+            <div class="quick-icon">✉</div>
+            <div>
+              <div class="quick-label">email</div>
+              <div class="quick-value"><a href="mailto:hey.anandu08@gmail.com">hey.anandu08@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="quick-item">
+            <div class="quick-icon">⌥</div>
+            <div>
+              <div class="quick-label">github</div>
+              <div class="quick-value"><a href="https://github.com/heyanandu08-max" target="_blank" rel="noopener">heyanandu08-max</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="form" action="mailto:hey.anandu08@gmail.com" method="post" enctype="text/plain">
+        <label for="cname">Name</label>
+        <input id="cname" name="name" type="text" placeholder="Your name" required>
+
+        <label for="cemail">Email</label>
+        <input id="cemail" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="cmsg">Message</label>
+        <textarea id="cmsg" name="message" placeholder="Tell me about your project..." required></textarea>
+        <div class="form-note">// opens your email app with this message pre-filled</div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Send message →</button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Anandu · A.S.A</span>
+    <span><a href="index.html">back to home</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
